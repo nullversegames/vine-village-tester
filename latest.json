@@ -1,0 +1,51 @@
+{
+ "protocol": 1,
+ "ended": false,
+ "version": "0.1.1",
+ "build": 1,
+ "notes": [
+  "첫 시험판이에요",
+  "마을 5곳, 도구 6가지, 채소 주민, 벌레 3종"
+ ],
+ "pck": {
+  "size": 60629504,
+  "sha256": "237a84eb131fea9d6d525a241a546f89c6d536e2edde90851d58ed9429589445",
+  "parts": [
+   {
+    "name": "vine-1.1.bin",
+    "size": 9000000,
+    "sha256": "6f93021b040ee7c085e59db9f9db5ba5d60c5fec8f8b55d7b15070d9ccfdc555"
+   },
+   {
+    "name": "vine-1.2.bin",
+    "size": 9000000,
+    "sha256": "00849a215b96b5069c6641281a131573b6c4c8f7d64766a63e5f5bbf67bdec47"
+   },
+   {
+    "name": "vine-1.3.bin",
+    "size": 9000000,
+    "sha256": "4185dbb241780807ff5767daf11023f066aa56cc1555d4bd6136c2801e36ce6c"
+   },
+   {
+    "name": "vine-1.4.bin",
+    "size": 9000000,
+    "sha256": "e00cf08dad270e7075daecf9fee998898a0f01410b0ac2dcc99caf6ff5c5e71d"
+   },
+   {
+    "name": "vine-1.5.bin",
+    "size": 9000000,
+    "sha256": "30046163e405127d2ab97e0805cd1ef789f053065be73f0e80bd999556b68eae"
+   },
+   {
+    "name": "vine-1.6.bin",
+    "size": 9000000,
+    "sha256": "8d5c6495d7bb23aa78b3f227d83233d914c52cc18e1ca88a60992a6ffc669d82"
+   },
+   {
+    "name": "vine-1.7.bin",
+    "size": 4594311,
+    "sha256": "8873e027bf67721deac24a93a05b79f5849484c8172203ad4d0d743ea070e72e"
+   }
+  ]
+ }
+}
