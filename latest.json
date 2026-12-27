@@ -1,56 +1,57 @@
 {
  "protocol": 1,
  "ended": false,
- "version": "0.1.4",
- "build": 4,
+ "version": "0.1.5",
+ "build": 5,
  "notes": [
-  "첫 마을 집의 절반쯤은 덩굴을 다 걷으면 본뿌리가 남아요. 길가의 굵은 줄기를 붙잡고 좌우로 흔들며 버티면, 길바닥이 뜯겨 오다가 뿌리 뭉치가 통째로 뽑혀요",
-  "시작 지점의 첫 집은 금방 끝나게 했어요",
-  "화면 흔들림은 설정에서 끌 수 있어요"
+  "뜯는 손맛을 식물원처럼 고쳤어요. 줄기가 손에 잡혀 내 앞까지 늘어나고, 뒤로 버틸수록 잘 뜯겨요",
+  "마우스 빠르기를 식물원과 같게 맞췄어요",
+  "본뿌리에서 감자, 큰 무, 당근, 땅콩, 고구마가 나와요. 드물게 산삼도 나와요",
+  "뽑은 작물은 집 앞에 두거나 팔 수 있어요. 약하게 당기면 뿌리만 나와요"
  ],
  "pck": {
-  "size": 67801072,
-  "sha256": "153fbb1cfa4121be027efc623790cf03769deb8dca93bc1c3cbdcb5b3f5c54e1",
+  "size": 68544012,
+  "sha256": "49c20e3590d2a85ace3ab1e3c003b6289e0686ddcd36c0a0e2eee1278ed34f8a",
   "parts": [
    {
-    "name": "vine-4.1.bin",
+    "name": "vine-5.1.bin",
     "size": 9000000,
-    "sha256": "4763b9bd82761afbd2cdf5ad810bca931d6e259c2ed38ca6d47bf13bf99b6776"
+    "sha256": "63265ef77c91b87008ffe411e5c6ca5f3addc825e479188921e856d1461c9576"
    },
    {
-    "name": "vine-4.2.bin",
+    "name": "vine-5.2.bin",
     "size": 9000000,
     "sha256": "99f7c0c343f437091ec15544299edfb2c9ce5d33ebc6b1e67a6b386cbb043721"
    },
    {
-    "name": "vine-4.3.bin",
+    "name": "vine-5.3.bin",
     "size": 9000000,
     "sha256": "8ae6718998dbb2094b4e778a8d4531d54b87f80a6f8d95e1edc32852f37fd6bd"
    },
    {
-    "name": "vine-4.4.bin",
+    "name": "vine-5.4.bin",
     "size": 9000000,
     "sha256": "6c7628323673249fbd8de8a21347edd0e426c0f54b9b9b62f88243df403ff68b"
    },
    {
-    "name": "vine-4.5.bin",
+    "name": "vine-5.5.bin",
     "size": 9000000,
     "sha256": "937bc22a57ced479d4cbca3715a1a33b0a60e2e91bf2f291fd92b0b24f698572"
    },
    {
-    "name": "vine-4.6.bin",
+    "name": "vine-5.6.bin",
     "size": 9000000,
-    "sha256": "a4c54acc24c2cda3de2d8ede51fe3954356b825ab092e75ee5cc125a9ca13e5c"
+    "sha256": "442b7857f9f88b2816b4c55d32f68ca606aca400dc8c38f35ef4b8eb0bf2cf92"
    },
    {
-    "name": "vine-4.7.bin",
+    "name": "vine-5.7.bin",
     "size": 9000000,
-    "sha256": "31b5cf29ddd38040b10620dd1c5002ad866d9efce8b491b23f30feef7a2ba394"
+    "sha256": "1edc2df6e1d30b3ad9b8058663a073e1d02d7d57af9b180b8211f270e201a5da"
    },
    {
-    "name": "vine-4.8.bin",
-    "size": 2060767,
-    "sha256": "4f281e7bf8aafd4d6eb6f8a0e878cf719d273bfcaa9ed53d211dc12522236353"
+    "name": "vine-5.8.bin",
+    "size": 2787655,
+    "sha256": "edaf1d8fd59f9e0c818acb2628a23fb2958caa7f5d86cf3201abb1f8cbe7c553"
    }
   ]
  }
