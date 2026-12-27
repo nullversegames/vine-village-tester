@@ -1,50 +1,54 @@
 {
  "protocol": 1,
  "ended": false,
- "version": "0.1.1",
- "build": 1,
+ "version": "0.1.2",
+ "build": 2,
  "notes": [
-  "첫 시험판이에요",
-  "마을 5곳, 도구 6가지, 채소 주민, 벌레 3종"
+  "덩굴을 붙잡고 좌우로 흔들어 뜯어요. 장갑을 사서 손아귀 힘을 키우면 모든 도구가 세져요",
+  "질긴 덩굴도 처음부터 손으로 뜯을 수 있어요. 대신 아주 오래 걸려요",
+  "마을이 넓어지고 건물이 두 배 넘게 늘었어요. 걷기, 달리기, 점프는 못뽑기와 같아요",
+  "전기톱을 비롯한 도구 소리를 새로 만들었어요",
+  "벌레가 작아졌고 무당벌레는 기어다니거나 날아요",
+  "가격과 강화를 엔딩까지 6시간쯤 되게 다시 맞췄어요. 예전 기록은 이어지지 않아요"
  ],
  "pck": {
-  "size": 60629504,
-  "sha256": "237a84eb131fea9d6d525a241a546f89c6d536e2edde90851d58ed9429589445",
+  "size": 65459648,
+  "sha256": "ec1f5b3a4e1c775e1ea7d40a46b4f641ea1416cb2dfd8610cd7ed4cbcfce8879",
   "parts": [
    {
-    "name": "vine-1.1.bin",
+    "name": "vine-2.1.bin",
     "size": 9000000,
-    "sha256": "6f93021b040ee7c085e59db9f9db5ba5d60c5fec8f8b55d7b15070d9ccfdc555"
+    "sha256": "2deb6fd4ac561c56bd291c27ecb99fe4ec5f46794d0cc1c341657cba2ab0d1b6"
    },
    {
-    "name": "vine-1.2.bin",
+    "name": "vine-2.2.bin",
     "size": 9000000,
-    "sha256": "00849a215b96b5069c6641281a131573b6c4c8f7d64766a63e5f5bbf67bdec47"
+    "sha256": "8b0204475b942fbdf1bbb7bd8ffbb8307607abad3f7cbbb4075f806e9d3d965d"
    },
    {
-    "name": "vine-1.3.bin",
+    "name": "vine-2.3.bin",
     "size": 9000000,
-    "sha256": "4185dbb241780807ff5767daf11023f066aa56cc1555d4bd6136c2801e36ce6c"
+    "sha256": "e1942f8bd951bfea3eca6869ce858027fe36412fa5fbf0bd3a48e4824d316fb8"
    },
    {
-    "name": "vine-1.4.bin",
+    "name": "vine-2.4.bin",
     "size": 9000000,
-    "sha256": "e00cf08dad270e7075daecf9fee998898a0f01410b0ac2dcc99caf6ff5c5e71d"
+    "sha256": "c097c83de8bf80fc8920f6e7e27c43211694fcbb0ca24bc1be81fbf7a48a6527"
    },
    {
-    "name": "vine-1.5.bin",
+    "name": "vine-2.5.bin",
     "size": 9000000,
-    "sha256": "30046163e405127d2ab97e0805cd1ef789f053065be73f0e80bd999556b68eae"
+    "sha256": "971e482ffd3e02da36e619a9ee7fd5d991c55d04667accf486a8d543152f82f8"
    },
    {
-    "name": "vine-1.6.bin",
+    "name": "vine-2.6.bin",
     "size": 9000000,
-    "sha256": "8d5c6495d7bb23aa78b3f227d83233d914c52cc18e1ca88a60992a6ffc669d82"
+    "sha256": "ccebb3db09711bb4e538c29a06826ec8c415d6a292d70536b10985e2e2836b21"
    },
    {
-    "name": "vine-1.7.bin",
-    "size": 4594311,
-    "sha256": "8873e027bf67721deac24a93a05b79f5849484c8172203ad4d0d743ea070e72e"
+    "name": "vine-2.7.bin",
+    "size": 8820148,
+    "sha256": "3a94c51809fac1d1f9dfc178ace2b2267a2db1c32d6d5ee2714d4dd1aa515a09"
    }
   ]
  }
